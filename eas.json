@@ -1,0 +1,43 @@
+{
+  "cli": {
+    "version": ">= 16.27.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": false,
+      "ios": {
+        "applicationArchivePath": "ios/build/*",
+        "simulator": true
+      },
+      "android": {
+        "buildType": "apk"
+      },
+      "environment": "production"
+    },
+    "preview": {
+      "distribution": "internal",
+      "environment": "production",
+      "ios": {
+        "applicationArchivePath": "ios/build/*"
+      },
+      "android": {
+        "buildType": "apk"
+      },
+      "autoIncrement": true
+    },
+    "production": {
+      "environment": "production",
+      "ios": {
+        //"applicationArchivePath": "ios/build/*"
+      },
+      "android": {
+        "buildType": "apk"
+      },
+      "autoIncrement": true
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}
